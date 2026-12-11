@@ -1,5 +1,4 @@
-# Module-3
-# 🧹 Strings-Remove Nth Index Character from a String
+# Remove Character at Specified Index
 
 ## 🎯 Aim
 To write a Python program that accepts a string and removes the character at a specified index.
@@ -15,8 +14,26 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+```python
+def remove(string):
+    n = int(input("Enter the index of the character to remove: "))
+    a = ""
+    for i in range(len(string)):
+        if i != n:
+            a += string[i]
+    return a
 
-## Output
+text = input("Enter a string: ")
+modified_text = remove(text)
+print("Modified string:", modified_text)
+```
 
-## Result
+## 🖥️ Output
+```text
+Enter a string: Python
+Enter the index of the character to remove: 2
+Modified string: Pyhon
+```
+
+## ✅ Result
+Thus, the Python program to remove the character at a specified index from a given string was executed successfully, and the desired output was obtained.

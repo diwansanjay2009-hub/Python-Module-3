@@ -22,10 +22,9 @@ print("Does 'n' exist in tuple?:", 'n' in x)
 print("Does 8 exist in tuple?:", 8 in x)
 
 ~~~
-### 🖥️ Output
+## 🖥️ Output
 ~~~Does 'n' exist in tuple?: True
 Does 8 exist in tuple?: False~~~
 
-### ✅ Result
+## ✅ Result
 Thus, the Python program to check the existence of elements in a tuple was executed successfully, and the output was verified.
-"""
